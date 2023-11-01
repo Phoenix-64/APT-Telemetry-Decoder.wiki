@@ -4,6 +4,8 @@ Possible cmap values can be found in the [matplotlib](https://matplotlib.org/sta
 `temp_images = grabber.falsecolor_temp(cmap="jet", filter_size=6, bars=True)`
 
 
+The `correct_img_lvls()` function and updating the telemetry is directly handled by it no need to do that 
+
 In the figure, the temperature values under the cursor can be read in the top right corner of the image.
 
 ![grafik](https://github.com/Phoenix-64/APT-Telemetry-Decoder/assets/52720948/72c483f1-7ae7-4460-ba86-4c940e260fda)
