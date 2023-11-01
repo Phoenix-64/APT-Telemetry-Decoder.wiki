@@ -11,5 +11,11 @@ An example for NOAA 18 would be:
 
 `grabber = TelemetryGrabber("raw1.png", 1)`
 
+
+### Interpreting the data:
+A detailed description of the data recovered and its construction can be found in the [NOAA user guide](https://noaasis.noaa.gov/NOAASIS/pubs/Users_Guide-Building_Receive_Stations_March_2009.pdf).
+
 ### Available functions:
 * [generate_telemetry()](https://github.com/Phoenix-64/APT-Telemetry-Decoder/wiki/Generate-Telemetry)
+* [generate_space()](https://github.com/Phoenix-64/APT-Telemetry-Decoder/wiki/Generate-Space-Data)
+* [get_channel_type()](https://github.com/Phoenix-64/APT-Telemetry-Decoder/wiki/Get-channel-type)
