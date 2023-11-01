@@ -5,5 +5,6 @@ Possible cmap values can be found in the [matplotlib](https://matplotlib.org/sta
 
 
 In the figure, the temperature values under the cursor can be read in the top right corner of the image.
+
 ![grafik](https://github.com/Phoenix-64/APT-Telemetry-Decoder/assets/52720948/72c483f1-7ae7-4460-ba86-4c940e260fda)
 
